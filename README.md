@@ -1,16 +1,16 @@
-#Product Manager
+Product Manager
 
 En webbapplikation för produkthantering byggd med Node.js, Express, JavaScript och SQLite
 
-#Funktioner
+Funktioner
 
 -Visa alla produkter.
--Lägg till nya produkter.
+-Lägga till nya produkter.
 -Uppdatera produkter via API.
 -Radera produkter.
 -Spara produkter i en SQLite-databas.
 
-#Tekniker
+Tekniker
 
 -HTML
 -CSS
@@ -19,24 +19,29 @@ En webbapplikation för produkthantering byggd med Node.js, Express, JavaScript 
 -Express
 -SQLite med better-sqlite3
 
-#Installation
+Installation
 
 1.Klona projektet från GitHub
 2.Öppna projektmappen i terminalen
 3.Installera beroenden:
     npm install
 
-#Databas
-
+Databas
 
 SQLite-databasen och tabellen skapas automatiskt när applikationen startas.
-SQL-strukturen finns även i `database/schema.sql`.
+SQL-strukturen finns även i database/schema.sql.
 
-#Starta applikationen
+Starta applikationen
 
-Kör följande kommande i terminalen:
-    node server.js
+Starta applikationen med:
+    npm start
 
 Öppna sedan webbläsaren på:
 
 http://localhost:3000
+
+
+Utveckling
+
+För att starta applikationen med Nodemon under utveckling, kör:
+    npm run dev
