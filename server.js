@@ -73,3 +73,4 @@ app.put("/api/products/:id", (req, res) => { //tar emot uppdateringsförfrågan/
 app.listen(PORT, () => {
     console.log(`Servern körs på http://localhost:${PORT}`);
 });
+

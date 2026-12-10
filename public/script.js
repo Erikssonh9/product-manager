@@ -118,7 +118,7 @@ productForm.addEventListener("submit", async (event) => {
 
     console.log("Produkten har sparats:", savedProduct);
 
-    hamtaProdukter();
+    await hamtaProdukter();
 
     productForm.reset();
 
